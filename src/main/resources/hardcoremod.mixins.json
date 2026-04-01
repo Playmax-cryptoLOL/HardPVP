@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.aid.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExampleMixin",
+        "MaceItemMixin",
+        "FishingRodPVPMixin",
+        "BowAimbotMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
